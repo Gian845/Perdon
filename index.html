@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="personalizar.css">
+</head>
+<body>
+    <h1>Hola amorcito</h1>
+    <button class="transparente" onclick="window.open('https://gian845.github.io/Losiento/', '_blank')">
+    I love you 💖
+    </button>
+    <button class="transparente2" onclick="window.open('https://gian845.github.io/Flowers/', '_blank')">
+    Я тебя люблю💖
+    </button>
+    <div class="cambia-color" onclick="animarCorazones(event)">
+    Perdon Angela 💖
+    <div class="corazones"></div>
+</div>
+
+<script>
+function animarCorazones(e) {
+    const container = e.currentTarget.querySelector('.corazones');
+    for (let i = 0; i < 8; i++) {
+        const heart = document.createElement('span');
+        heart.className = 'corazon';
+        heart.style.left = (50 + Math.random() * 100 - 50) + '%';
+        heart.style.animationDelay = (Math.random() * 0.5) + 's';
+        container.appendChild(heart);
+        setTimeout(() => heart.remove(), 1200);
+    }
+     setTimeout(() => {
+            window.open('https://youtu.be/lI4MlPOlTFU?si=548ONS5hX5QXPMCH', '_blank');
+    }, 1000);
+}
+
+function animarCorazonesImagen(e) {
+    const container = e.currentTarget.querySelector('.corazones');
+    for (let i = 0; i < 8; i++) {
+        const heart = document.createElement('span');
+        heart.className = 'corazon';
+        heart.style.left = (50 + Math.random() * 100 - 50) + '%';
+        heart.style.animationDelay = (Math.random() * 0.5) + 's';
+        container.appendChild(heart);
+        setTimeout(() => heart.remove(), 1200);
+    }
+    setTimeout(() => {
+            window.open('https://youtu.be/VuDc8HQ3Rbg?si=N9T71f5CKtatWXEZ', '_blank');
+    }, 1000);
+}
+
+</script>
+    <h2>Perdon por hacerte sentir mal eh ignorarte, yo no queria hacerte daño y hice esto para ti 💝💝</h2>
+    <div class="imagen-corazones" onclick="animarCorazonesImagen(event)">
+    <img src="Teamo.jpg" alt="Imagen especial" />
+    <div class="corazones"></div>
+</div>
+</body>
+</html>
